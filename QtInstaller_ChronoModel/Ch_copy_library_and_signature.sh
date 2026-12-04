@@ -23,11 +23,11 @@ clear
 # ---------------------------- A VERIFIER ---------------------------------
 VERSION=4.0.0
 
-QT_VERSION=6.11.1
+QT_VERSION=6.12.1
 QT_ROOT=/Users/dufresne/Qt/$QT_VERSION/macos
 QT_BIN_PATH=$QT_ROOT/bin
 
-RELEASE_PATH=/Users/dufresne/ChronoModel-SoftWare/chronomodel/build/Qt_6_11_1_for_macOS-Release/build/release
+RELEASE_PATH=/Users/dufresne/ChronoModel-SoftWare/chronomodel/build/Qt_6_12_1_for_macOS_Release/build/release
 SRC_BUNDLE="$RELEASE_PATH/chronomodel.app"
 
 # libomp universel (install name @rpath/libomp.dylib) : sert de -libpath à macdeployqt

@@ -65,7 +65,7 @@ AbstractItem::AbstractItem(AbstractScene* scene, QGraphicsItem* parent):
 
     // Not supported with retina display in Qt 5.3
     // but now we are in Qt 6
-//#ifndef Q_OS_MAC
+//#ifndef Q_OS_MACOS
 /*    QGraphicsDropShadowEffect* shadow = new QGraphicsDropShadowEffect();
     shadow->setColor(Qt::black);
     shadow->setBlurRadius(30);

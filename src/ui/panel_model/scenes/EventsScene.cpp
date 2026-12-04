@@ -1237,7 +1237,7 @@ void EventsScene::keyPressEvent(QKeyEvent* keyEvent)
      * On macOS Qt::MetaModifier correspond to the keyboard key "Ctrl"
      * and      Qt::ControlModifier to the keyboard key "cmd"
      */
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     else if (keyEvent->modifiers() == Qt::ControlModifier)  {
         mSelectKeyIsDown = true;
         qDebug() << "[EventsScene::keyPressEvent] You Press: "<< "Qt::ControlModifier";
@@ -1279,7 +1279,7 @@ void EventsScene::keyReleaseEvent(QKeyEvent* keyEvent)
         QGraphicsScene::keyReleaseEvent(keyEvent);
     }
 #endif
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     else if ((QApplication::keyboardModifiers() == Qt::ControlModifier)) {
        // qDebug() << "EventsScene::keyReleaseEvent You Released: "<<"Qt::ControlModifier";
         mDrawingArrow = false;

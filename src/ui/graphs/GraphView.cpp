@@ -642,7 +642,7 @@ void GraphView::resizeEvent(QResizeEvent* )
 
 void GraphView::updateGraphSize(qreal w, qreal h)
 {
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
      mBottomSpacer = 0.02 * h;
 #else
      mBottomSpacer = 0.04 * h;

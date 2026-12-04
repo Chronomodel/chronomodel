@@ -78,7 +78,7 @@ void customMessageHandler(QtMsgType type, const QMessageLogContext &context, con
 int main(int argc, char *argv[])
 {
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     if (math_errhandling & MATH_ERREXCEPT) {
         std::cout << "cmath raises exceptions" << std::endl;
         feclearexcept(FE_ALL_EXCEPT);

@@ -36,7 +36,7 @@ AboutDialog::AboutDialog(QWidget* parent, Qt::WindowFlags flags):QDialog(parent,
     const QString text = "About " + qGuiApp->applicationDisplayName();//+ " Version: " + qApp->applicationVersion();
     setWindowTitle(text);
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     QString path  =  qApp->applicationDirPath();
     QDir dir(path);
     dir.cdUp();

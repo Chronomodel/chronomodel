@@ -14,7 +14,7 @@ clear
 VERSION=4.0.0
 QT_BIN_PATH=/Users/dufresne/Qt/Tools/QtInstallerFramework/4.11/bin
 
-RELEASE_PATH=/Users/dufresne/ChronoModel-SoftWare/chronomodel/build/Qt_6_11_1_for_macOS-Release/build/release
+RELEASE_PATH=/Users/dufresne/ChronoModel-SoftWare/chronomodel/build/Qt_6_12_1_for_macOS_Release/build/release
 
 ROOT_PATH="$(cd "$(dirname "$0")" && pwd)"
 STAGING="$ROOT_PATH/staging"
@@ -52,7 +52,7 @@ ditto "$BUNDLE" "$DEST/chronomodel.app"
 #cp -R $BASH_BUNDLE installer-packages-macOS/chronomodel_QtIFW.composant2/data
 
 echo "➡️  3 - Detection automatique de la version de Qt et de macOS"
-# Version Qt : extraite du nom du dossier de build (ex: Qt_6_11_1_for_macOS-Release -> 6.11.1),
+# Version Qt : extraite du nom du dossier de build (ex: Qt_6_12_1_for_macOS_Release -> 6.12.1),
 # comme pour l'installeur Windows (QtIFW_script_winOS.bat) qui la deduit de QTVERSION.
 QT_KIT=$(echo "$RELEASE_PATH" | grep -oE 'Qt_[0-9]+_[0-9]+_[0-9]+' || true)
 if [ -n "$QT_KIT" ]; then

@@ -492,7 +492,7 @@ public:
 
     static QString AppPluginLibrary()
     {
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
         return QStandardPaths::standardLocations(QStandardPaths::GenericDataLocation).at(0) + QString("/CNRS/ChronoModel");
 #else
         return QStandardPaths::standardLocations(QStandardPaths::GenericDataLocation).at(0) + QString("/CNRS/ChronoModel");

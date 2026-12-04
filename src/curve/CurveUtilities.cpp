@@ -31,7 +31,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 #include "StdUtilities.h"
 
 #ifdef DEBUG
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
    #include <cfenv>
 #endif
 #endif
@@ -7013,7 +7013,7 @@ t_prob h_YWI_AY_composanteX(const SplineMatricesLD &matrices, const std::vector<
     const t_prob log_det_1_2 = std::transform_reduce(PAR matDq.diagonal().cbegin()+1, matDq.diagonal().cend()-1, matD.diagonal().cbegin()+1, 0., std::plus{}, [](double val1,  double val2) { return logl(val1/val2); });
 
 #ifdef DEBUG
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     if (math_errhandling & MATH_ERRNO) {
         if (errno==EDOM)
             qDebug()<<"[MCMCLoopCurve::h_YWI_AY_composanteX] errno set to EDOM";
@@ -7077,7 +7077,7 @@ t_prob h_YWI_AY_composanteY(const SplineMatricesLD &matrices, const std::vector<
 
 #ifdef DEBUG
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     if (math_errhandling & MATH_ERRNO) {
         if (errno==EDOM)
             qDebug()<<"[MCMCLoopCurve::h_YWI_AY_composanteY] errno set to EDOM";
@@ -7140,7 +7140,7 @@ t_prob h_YWI_AY_composanteZ(const SplineMatricesLD &matrices, const std::vector<
     const t_prob log_det_1_2 = std::transform_reduce(PAR matDq.diagonal().cbegin()+1, matDq.diagonal().cend()-1, matD.diagonal().cbegin()+1, 0.0, std::plus{}, [](double val1,  double val2) { return logl(val1/val2); });
 
 #ifdef DEBUG
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     if (math_errhandling & MATH_ERRNO) {
         if (errno==EDOM)
             qDebug()<<"[MCMCLoopCurve::h_YWI_AY_composanteZ] errno set to EDOM";

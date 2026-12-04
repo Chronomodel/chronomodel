@@ -379,7 +379,7 @@ void ProjectView::updateResultsLog()
         mLogResultsEdit->setText(model->getResultsLog());
 
     }
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     const QFont font (qApp->font());
     QString styleSh = "QLineEdit { border-radius: 5px; font: "+ QString::number(font.pointSize()) + "px ;font-family: "+font.family() + ";}";
     mLogResultsEdit->setStyleSheet(styleSh);

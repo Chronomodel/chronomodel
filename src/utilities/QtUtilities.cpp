@@ -206,7 +206,7 @@ int defaultDpiX()
 
 qreal dpiScaled(qreal value)
 {
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     // On mac the DPI is always 72 so we should not scale it
     return value;
 #else
@@ -654,7 +654,7 @@ QString textBackgroundColor(const QString &str, const QColor &color)
 
 QColor randomColor()
 {
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     return QColor(arc4random() % 255,
                   arc4random() % 255,
                   arc4random() % 255);

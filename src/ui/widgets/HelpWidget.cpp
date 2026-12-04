@@ -55,7 +55,7 @@ void HelpWidget::construct()
     mHyperLink->setOpenExternalLinks(true);
 
     // Not yet supported with retina display in Qt 5.3
-#ifndef Q_OS_MAC
+#ifndef Q_OS_MACOS
    /* QGraphicsDropShadowEffect* shadow = new QGraphicsDropShadowEffect();
     shadow->setColor(Qt::black);
     shadow->setBlurRadius(4);

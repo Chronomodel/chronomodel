@@ -250,7 +250,7 @@ void Button::paintEvent(QPaintEvent* e)
     QRectF r = rect();
 
     if (mUseMargin) {
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
         const int m = style()->pixelMetric(QStyle::PM_ButtonMargin);
         r.adjust(m, m, -m, -m);
 #endif

@@ -9,7 +9,7 @@
 #   cd /Users/dufresne/ChronoModel-SoftWare/chronomodel/QtInstaller_ChronoModel
 #   bash QtIFW_script_macOS.sh
 #   bash Ch_make_dmg_macOS.sh                     # prend le dernier installeur cree
-#   bash Ch_make_dmg_macOS.sh ChronoModel_v3.3.8_Qt6.11.1_macOS14_20260924_Installer
+#   bash Ch_make_dmg_macOS.sh ChronoModel_v4.0.0_Qt6.12.1_macOS14_20261204_Installer
 # _________________________
 
 set -euo pipefail

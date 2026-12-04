@@ -114,7 +114,7 @@ QList<qreal> AxisTool::paint(QPainter &p, const QRectF &r, qreal graduationSize,
     
     QFontMetrics fm (p.font());
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     const int textHeight = int (1.1 * (fm.descent() + fm.ascent()) );
 #else
     const int textHeight = fm.height();
