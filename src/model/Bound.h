@@ -44,9 +44,9 @@ public:
 
     explicit Bound(const QJsonObject& json);
 
-    virtual Bound& operator=(const Bound& origin);
+    Bound& operator=(const Bound& origin);
     /** Move assignment operator */
-    virtual Bound& operator=(Bound&& origin) noexcept;
+    Bound& operator=(Bound&& origin) noexcept;
 
     static const Bound fromJson(const QJsonObject& json);
     virtual QJsonObject toJson() const;

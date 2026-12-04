@@ -425,8 +425,9 @@ public:
     explicit MetropolisVariable(const MetropolisVariable& origin);
 
     virtual ~MetropolisVariable();
-    virtual MetropolisVariable& operator=(const MetropolisVariable& origin);
-    virtual MetropolisVariable& operator=(MetropolisVariable&& origin) noexcept;
+    // operator= non virtuels : aucune classe dérivée ne les redéfinit (évite -Woverloaded-virtual)
+    MetropolisVariable& operator=(const MetropolisVariable& origin);
+    MetropolisVariable& operator=(MetropolisVariable&& origin) noexcept;
 
     virtual void clear();
     virtual void shrink_to_fit() noexcept;

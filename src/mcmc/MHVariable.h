@@ -32,6 +32,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
 #include "MetropolisVariable.h"
 #include "Generator.h"
 #include <deque>
+#include <algorithm>
+#include <cmath>
+#include <memory>
 
 /**
  * @brief Test d'acceptation Metropolis-Hastings basé sur un rapport donné

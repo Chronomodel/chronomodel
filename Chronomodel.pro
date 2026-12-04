@@ -187,8 +187,11 @@ CONFIG(release, debug|release) {
     #QMAKE_CXXFLAGS += -O3 -funroll-loops -ffast-math // dangereux pour eigen désactive isfinite
     #QMAKE_CFLAGS   += -O3 -funroll-loops -ffast-math
 
-   QMAKE_CXXFLAGS += -O3 -funroll-loops
-   QMAKE_CFLAGS   += -O3 -funroll-loops
+   # -O3 : passer par optimize_full. Un -O3 dans QMAKE_CXXFLAGS est écrasé par le -O2
+   # du mkspec (QMAKE_CXXFLAGS_RELEASE), placé après dans la ligne de compilation.
+   CONFIG += optimize_full
+   QMAKE_CXXFLAGS += -funroll-loops
+   QMAKE_CFLAGS   += -funroll-loops
 
     # ---- Linux / MinGW (x86_64 générique optimisé) ----
     unix:!macx {
@@ -438,8 +441,9 @@ win32{
 }
 #linux :
 unix:!macx{
-        INCLUDEPATH += lib/fftw-3.2.2
-        LIBS += -lfftw3
+        # FFTW système (paquet libfftw3-dev, en-têtes dans /usr/include)
+        # fftw3_threads doit précéder fftw3 (fftw_init_threads, fftw_plan_with_nthreads...)
+        LIBS += -lfftw3_threads -lfftw3 -lpthread
 }
 
 #########################################

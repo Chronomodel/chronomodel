@@ -37,6 +37,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 #include <QColor>
 #include <QJsonObject>
 #include <vector>
+#include <unordered_set>
 
 class Model;
 class Phase;
@@ -157,11 +158,11 @@ public:
     /** Destructor */
     virtual ~Event();
 
-    /** Copy assignment operator */
-    virtual Event& operator=(const Event& origin);
+    /** Copy assignment operator (non virtuel : Bound ne le redéfinit pas, évite -Woverloaded-virtual) */
+    Event& operator=(const Event& origin);
 
     /** Move assignment operator */
-    virtual Event& operator=(Event&& origin) noexcept;
+    Event& operator=(Event&& origin) noexcept;
 
     virtual void copyFrom(const Event& event);
 
