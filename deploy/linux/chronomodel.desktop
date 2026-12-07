@@ -1,12 +1,11 @@
 [Desktop Entry]
 Type=Application
+Version=1.5
 Name=ChronoModel
-GenericName=ChronoModel
-Version=4.0.0
-Encoding=UTF-8
+GenericName=Bayesian chronological modelling
 Comment=Chronological Modelling of Archaeological Data using Bayesian Statistics
 Icon=chronomodel
-Exec=/usr/bin/chronomodel
+Exec=chronomodel
 Terminal=false
-Keywords=datation;dating
-Categories=Application;Utility;
+Keywords=dating;chronology;bayesian;archaeology;radiocarbon;
+Categories=Science;Education;

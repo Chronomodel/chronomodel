@@ -1,3 +1,9 @@
+chronomodel (4.0.0-3) unstable; urgency=medium
+
+  * Package build 4.0.0 for Qt 6.8.2 (Debian 13, Ubuntu 25.04 and later).
+
+ -- Dufresne Philippe <philippe.dufresne@univ-rennes.fr>  Mon, 07 Dec 2026 16:12:27 +0100
+
 chronomodel (4.0.0-2) unstable; urgency=medium
 
   * Release 4.0.0, 2026-11-18.
@@ -12,12 +18,6 @@ chronomodel (4.0.0-1) unstable; urgency=medium
   * Pre-release 4.0.0, 2026-10-22.
 
  -- Dufresne Philippe <philippe.dufresne@univ-rennes.fr>  Thu, 22 Oct 2026 09:20:00 +0200
-
-chronomodel (3.3.5-1) unstable; urgency=medium
-
-  * Package build 3.3.5 for Qt6.4.2; automated build on 20250904.
-
- -- Dufresne Philippe <philippe.dufresne@univ-rennes.fr>  Thu, 04 Sep 2025 12:05:53 +0200
 
 chronomodel (3.2.7-0~jammy) jammy; urgency=low
 
